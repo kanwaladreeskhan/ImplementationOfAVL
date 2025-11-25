@@ -1,0 +1,7 @@
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ImplementationOfAVL\ImplementationOfAVL\bin\Debug\ImplementationOfAVL.exe.config
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ImplementationOfAVL\ImplementationOfAVL\bin\Debug\ImplementationOfAVL.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ImplementationOfAVL\ImplementationOfAVL\bin\Debug\ImplementationOfAVL.pdb
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ImplementationOfAVL\ImplementationOfAVL\obj\Debug\ImplementationOfAVL.csproj.AssemblyReference.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ImplementationOfAVL\ImplementationOfAVL\obj\Debug\ImplementationOfAVL.csproj.CoreCompileInputs.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ImplementationOfAVL\ImplementationOfAVL\obj\Debug\ImplementationOfAVL.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\ImplementationOfAVL\ImplementationOfAVL\obj\Debug\ImplementationOfAVL.pdb
